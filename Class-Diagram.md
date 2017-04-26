@@ -1,4 +1,4 @@
-![Class diagram](https://iv.pl/images/49728396623417643303.jpg)![Diagram klas][IMG]https://iv.pl/images/98101745382677445493.jpg[/IMG][/URL])
+![Class diagram](https://iv.pl/images/49728396623417643303.jpg)![Diagram klas]
 
 
 index.html zawiera interfejs aplikacji, w której zawarte są widoki takie jak Button albo Spinner.
