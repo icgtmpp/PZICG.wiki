@@ -1,4 +1,4 @@
-![Class diagram](https://iv.pl/images/49728396623417643303.jpg)
+![Module diagram](https://iv.pl/images/69716699754821109645.jpg)
 
 
 **index.html** zawiera interfejs aplikacji, w której zawarte są widoki takie jak Button albo Spinner.
