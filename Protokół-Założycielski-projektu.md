@@ -16,7 +16,7 @@ Członkowie grupy projektowej i ich rola w grupie:
 
     Maksymilian Kolp – Lider grupy i programista,
     Patryk Miler - główny programista,
-    Piotr Jaszczurowski, Tomasz Tomaszek - główni projektanci grafiki oraz programiści.
+    Piotr Jaszczurowski, Tomasz Tomaszek, Damian Mikołajczyk - główni projektanci grafiki oraz programiści.
 
 §4
 
