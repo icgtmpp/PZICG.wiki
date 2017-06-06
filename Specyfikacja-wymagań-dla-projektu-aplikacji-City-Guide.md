@@ -36,6 +36,5 @@ szpitale, centra handlowe, komendy policji, restauracje, najpopularniejsze atrak
 
 10. Kryteria skończenia projektu
 - Większość kodu pokryte (80%)
--  Maksymalnie 10 błędów po wykonaniu statycznej analizy kodu
 -  Aplikacja w 80% przetestowana w obszarze docelowego działania 
 
